@@ -471,7 +471,7 @@ export const ChatPage = ({ user, onLogout }) => {
             </ScrollArea>
 
             {/* Message Input */}
-            <div className="bg-white border-t border-gray-200 p-4">
+            <div className="bg-white border-t border-gray-200 p-4 relative z-50">
               {selectedFile && (
                 <div className="mb-2 flex items-center gap-2 bg-gray-100 p-2 rounded-lg">
                   <ImageIcon className="h-4 w-4 text-gray-600" />
